@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled CV - Shahed Fayez Abu Sahloul</title>
+    <style>
+        /* TODO 1: Body & Font Styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f1a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        /* TODO 2: Header with Gradient */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 12px;
+        }
+
+        /* TODO 3: Skills as Tags */
+        .skills li {
+            list-style: none;
+            display: inline-block;
+            background: #16213e;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+        }
+
+        /* TODO 4: Styled Table */
+        table {
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #333;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #16213e;
+        }
+
+        tr:nth-child(even) {
+            background-color: #1a1a2e;
+        }
+
+        /* TODO 5: Link Styling */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* TODO 6: Container Shadow */
+        .cv-container {
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* TODO 7: Circular Photo */
+        .cv-header img {
+            width: 150px;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+
+        <header class="cv-header">
+            <img src="https://via.placeholder.com/150" alt="Shahed Abu Sahloul">
+            <h1>Shahed Fayez Abu Sahloul</h1>
+            <p>Third-Year Student | Intelligent Systems and Computer Engineering</p>
+            <p>
+                Email: <a href="mailto:s421097478@gmail.com">s421097478@gmail.com</a> |
+                Phone: <a href="tel:+970594922460">+970 594 922 460</a> |
+                <a href="https://github.com/s421097478-collab" target="_blank">GitHub</a>
+            </p>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>
+                I am a third-year student at Al-Aqsa University, studying Intelligent
+                Systems and Computer Engineering. I am learning web development and
+                practicing HTML, CSS, and JavaScript.
+            </p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skills">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Git &amp; GitHub</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>BSc Intelligent Systems and Computer Engineering</td>
+                        <td>Al-Aqsa University</td>
+                        <td>2023 - Present</td>
+                        <td>In Progress</td>
+                    </tr>
+                    <tr>
+                        <td>Tawjihi - Scientific Stream</td>
+                        <td>Aka Secondary Girls School</td>
+                        <td>2022 - 2023</td>
+                        <td>Completed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <ul>
+                <li><strong>Personal CV</strong> - Semantic HTML CV page</li>
+                <li><strong>Registration Form</strong> - HTML form with validation</li>
+                <li><strong>Semantic Blog</strong> - Blog page using semantic elements</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>
+                <a href="mailto:s421097478@gmail.com">Email Me</a> |
+                <a href="https://github.com/s421097478-collab" target="_blank">GitHub</a>
+            </p>
+        </section>
+
+    </div>
+
+</body>
+</html>
